@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "confirm": {
+        "description": "Do you want to set up {name}?"
+      },
+      "user": {
+        "data": {
+          "address": "Device"
+        }
+      }
+    },
+    "abort": {
+      "no_devices_found": "No unconfigured AromaCare devices found.",
+      "already_configured": "Device is already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "capsule_type": { "name": "Capsule type" },
+      "oil_type": { "name": "Fragrance" },
+      "firmware_version": { "name": "Firmware version" },
+      "capsule_remaining": { "name": "Capsule remaining" },
+      "session_remaining": { "name": "Session remaining" }
+    }
+  }
+}
